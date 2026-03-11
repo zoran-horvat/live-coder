@@ -207,3 +207,6 @@ MailApi/_mails/*.*
 
 # Generated JS files
 */out/*
+
+# Build output
+**/*.vsix
